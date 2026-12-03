@@ -28,6 +28,18 @@ export default function About() {
               shipping, and I architected my own workflow around Claude Code,
               MCP, and Figma AI. Systems I built, not shortcuts I take.
             </p>
+            <p>
+              On the side, my wife Melissa and I run{" "}
+              <a
+                href="https://finemarkstudio.com"
+                className="u-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Finemark Studio
+              </a>
+              , a small design studio.
+            </p>
           </Reveal>
 
           <Reveal className="awards">

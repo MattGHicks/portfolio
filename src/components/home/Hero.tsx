@@ -1,14 +1,14 @@
-import { awards, goldCount } from "@/data/awards";
+import { designerOfRecord, goldCount } from "@/data/awards";
 
 // The statement is the signature: three lines of Fraunces at display
 // size, each revealed from behind a mask on load (CSS only — see
 // .hero-line in home.css). Everything else in the hero is quiet.
 export default function Hero() {
   const facts = [
-    { n: "190+", label: "government websites shipped" },
-    { n: String(awards.length), label: "Horizon Interactive awards" },
+    { n: "218", label: "approved government website designs" },
+    { n: "44", label: "states" },
+    { n: String(designerOfRecord.length), label: "Horizon awards as designer of record" },
     { n: `${goldCount}×`, label: "Gold as designer of record" },
-    { n: "1", label: "pool, run by hardware I wired" },
   ];
 
   return (
@@ -35,10 +35,11 @@ export default function Hero() {
 
         <div className="hero-row">
           <p className="hero-lede">
-            Three years and 190+ civic websites at Revize, nine Horizon
-            Interactive awards, a smart pool controller I reverse-engineered
-            and wired myself, and an AI-native design workflow I architected
-            from scratch. The gap between the Figma file and the deployed
+            Nearly four years at Revize: 218 approved government website
+            designs across 44 states and five Horizon Interactive awards as
+            designer of record. Plus a smart pool controller I
+            reverse-engineered and wired myself, and an AI-native design
+            workflow I built from scratch. The gap between the Figma file and the deployed
             thing is where most design dies. I work in that gap.
           </p>
           <ul className="hero-links">

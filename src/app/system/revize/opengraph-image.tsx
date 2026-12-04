@@ -1,7 +1,7 @@
 import { ogImage, ogSize, ogContentType } from "@/lib/og";
 import { work } from "@/data/work";
 
-const item = work.find((w) => w.slug === "revize")!;
+const item = work.find((w) => w.slug === "revize-at-scale")!;
 
 export const size = ogSize;
 export const contentType = ogContentType;

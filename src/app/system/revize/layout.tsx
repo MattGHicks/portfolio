@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Revize Design System — Matt Hicks",
+  title: "Revize at scale: 218 government sites — Matt Hicks",
   description:
-    "The Figma component library behind 190+ government websites — built for consistency, speed, and the team's ability to scale without rebuilding from scratch every time.",
+    "218 approved government website designs across 44 states and five Horizon Interactive awards as designer of record, built on Revize's Figma design system.",
 };
 
 export default function RevizeSystemLayout({ children }: { children: React.ReactNode }) {

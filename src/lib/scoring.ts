@@ -215,7 +215,7 @@ export function scoreRole(role: ScoreableRole): ScoreResult {
     reasons.push("B2B / infra / fintech — complex-systems narrative");
   } else if (bucket === "govtech_civic") {
     score += 8;
-    reasons.push("Govtech / civic — direct Revize parallel (190+ gov sites)");
+    reasons.push("Govtech / civic — direct Revize parallel (218 gov sites)");
   }
 
   // --- JD signal keywords (capped) -----------------------------------------

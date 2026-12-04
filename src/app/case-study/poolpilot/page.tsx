@@ -27,7 +27,7 @@ export default function CaseStudyPoolPilot() {
 
             <p className="cs-label">Case Study 01 · Side Project</p>
             <h1 className="cs-title">PoolPilot</h1>
-            <p className="cs-subtitle">A self-hosted smart controller for a &quot;dumb&quot; pool pump — reverse-engineered RS-485 protocol, hand-wired ESP32 bridge hardware, and a real-time mobile app with scheduling and energy analytics. Designed, engineered, and shipped end-to-end. It runs the family pool every day.</p>
+            <p className="cs-subtitle">A self-hosted smart controller for a &quot;dumb&quot; pool pump — reverse-engineered RS-485 protocol, hand-wired ESP32 bridge hardware, and a real-time mobile app with scheduling and energy analytics. Designed, engineered, and shipped end-to-end. It ran the family pool from June to mid-September 2026.</p>
 
             <div className="cs-tags">
               <span className="cs-tag">Product Design</span>
@@ -200,7 +200,7 @@ export default function CaseStudyPoolPilot() {
             <div className="cs-section animate-on-scroll">
               <p className="cs-section-label">Outcome</p>
               <h2 className="cs-section-title">The daily driver for an actual pool</h2>
-              <p className="cs-paragraph">PoolPilot has run our pool since the day it shipped — schedules executing on time, energy history accumulating, and pump control from anywhere on a phone. It replaced both the keypad ritual and the open-source dashboard, and it&apos;s the proof point I care most about as a designer: I can take a product from &quot;the hardware won&apos;t even talk&quot; to a polished, live, self-hosted app people actually use.</p>
+              <p className="cs-paragraph">PoolPilot ran our pool from June to mid-September 2026: schedules executing on time, energy history accumulating, and pump control from anywhere on a phone. In September the bridge&apos;s RS-485 link went silent, and the failsafe did its job: the pump timed out of external control and fell back to its own schedule. The bridge needs a repair at the pad before it takes over again. It replaced both the keypad ritual and the open-source dashboard, and it&apos;s the proof point I care most about as a designer: I can take a product from &quot;the hardware won&apos;t even talk&quot; to a polished, self-hosted app my family used every day.</p>
 
               <div className="cs-callout">
                 <div className="cs-callout-stat">5s</div>

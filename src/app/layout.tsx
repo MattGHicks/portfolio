@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://digitalfish.io"),
   title: "Matt Hicks — Product Designer & Engineer",
   description:
-    "Product designer and engineer — 190+ civic sites, nine Horizon Interactive awards, hardware side projects, and an AI-native workflow architected from scratch. Tampa, FL.",
+    "Product designer. 218 approved government website designs across 44 states, 5 Horizon Interactive awards as designer of record, and an AI-assisted workflow. Remote, Tampa, FL.",
 };
 
 export default function RootLayout({

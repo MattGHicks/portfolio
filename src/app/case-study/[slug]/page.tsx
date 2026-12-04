@@ -29,7 +29,7 @@ function nextFor(slug: string) {
   const n = practice[i + 1];
   return n
     ? { href: `/case-study/${n.slug}`, title: n.title, label: "Next in the practice" }
-    : { href: "/system/revize", title: "Revize Design System", label: "The system behind them" };
+    : { href: "/system/revize", title: "Revize at scale: 218 government sites", label: "The work behind them" };
 }
 
 export default function PracticeStudyPage({ params }: { params: { slug: string } }) {

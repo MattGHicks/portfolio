@@ -4,9 +4,11 @@ import { flagships } from "@/data/work";
 import Reveal from "./Reveal";
 import Plate from "./Plate";
 
-// Magazine rhythm: full plate, a pair, full plate. The two concept
-// studies share the pair; the two shipped things get the full width.
-const layout: Array<"full" | "half"> = ["full", "half", "half", "full"];
+// Government work leads: Revize at scale full width, then the Rankin and
+// Haw River pair. Franklin and PoolPilot full width, the two concepts last.
+const layout: Array<"full" | "half"> = [
+  "full", "half", "half", "full", "full", "half", "half",
+];
 
 export default function FlagshipWork() {
   return (
@@ -15,7 +17,7 @@ export default function FlagshipWork() {
         <header className="sec-head">
           <h2 className="serif">Selected work</h2>
           <p className="sec-meta label">
-            Four studies · two shipped, two concepts
+            Government work first · then products and concepts
           </p>
         </header>
 
@@ -40,6 +42,11 @@ export default function FlagshipWork() {
                           : "(max-width: 899px) 100vw, 680px"
                       }
                       priority={i === 0}
+                      style={
+                        w.posterPosition
+                          ? { objectPosition: w.posterPosition }
+                          : undefined
+                      }
                     />
                   </Plate>
                   <div className="plate-caption">

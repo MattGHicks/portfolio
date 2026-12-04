@@ -5,7 +5,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { work } from "@/data/work";
 
-const rows = work.filter((w) => w.tier === "archive" || w.tier === "system");
+import { flagships } from "@/data/work";
+
+const featured = new Set(flagships.map((w) => w.href));
+const rows = work.filter(
+  (w) => (w.tier === "archive" || w.tier === "system") && !featured.has(w.href)
+);
 
 // An index of the practice. On fine pointers a floating plate follows the
 // cursor with the hovered row's poster; on touch each row carries its own.
@@ -49,10 +54,11 @@ export default function PracticeIndex() {
         </header>
 
         <p className="practice-lede serif">
-          Three years at Revize and 190+ government websites: one Figma
-          design system, one 399-item accessibility checklist, every site
-          checked against WCAG 2.1 before it ships. Six recent approvals, and
-          the systems underneath them.
+          Nearly four years at Revize and 218 approved government website
+          designs across 44 states: one Figma design system, one 399-item
+          accessibility checklist, every design checked against WCAG 2.1
+          before handoff. More recent approvals, and the systems underneath
+          them.
         </p>
 
         <ol className="index" onMouseLeave={() => setActive(null)}>
@@ -66,7 +72,7 @@ export default function PracticeIndex() {
                 onBlur={() => setActive(null)}
               >
                 <span className="num index-num">
-                  {String(i + 5).padStart(2, "0")}
+                  {String(i + flagships.length + 1).padStart(2, "0")}
                 </span>
                 <span className="index-thumb" aria-hidden>
                   <Image src={w.poster} alt="" fill sizes="120px" />

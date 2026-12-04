@@ -27,9 +27,52 @@ export interface WorkItem {
   poster: string;
   clip?: string;
   accent?: string;
+  /** CSS object-position for the plate poster (tall page shots use "top"). */
+  posterPosition?: string;
 }
 
 export const work: WorkItem[] = [
+  {
+    slug: "revize-at-scale",
+    href: "/system/revize",
+    tier: "flagship",
+    archetype: "craft",
+    title: "Revize at scale: 218 government sites",
+    meta: "Gov · 44 states · Dec 2022 – now",
+    hook: "Nearly four years of fully remote work: 218 approved designs for cities, counties, libraries and special districts across 44 states, and five Horizon Interactive awards as designer of record.",
+    blurb:
+      "218 approved government website designs across 44 states, built on Revize's Figma design system: per-client themes on variables and tokens, a 399-item accessibility checklist, and every design checked against WCAG 2.1 before handoff.",
+    tags: ["Government Web", "Design Systems", "Accessibility"],
+    poster: "/images/home/revize-at-scale.jpg",
+  },
+  {
+    slug: "rankin-county",
+    href: "/case-study/rankin-county",
+    tier: "flagship",
+    archetype: "craft",
+    title: "Rankin County, Mississippi",
+    meta: "Gov · County · Approved October 2026",
+    hook: "Approved on the first concept with zero contrast failures across 58 text and background pairs. The Board's one rule was search, so search leads every page.",
+    blurb: practice.find((p) => p.slug === "rankin-county")!.subtitle,
+    tags: ["Search UX", "Accessibility", "Dev Handoff"],
+    poster: "/images/cs/rankin-county/home.jpg",
+    posterPosition: "top",
+    accent: "#017E8E",
+  },
+  {
+    slug: "haw-river",
+    href: "/case-study/haw-river",
+    tier: "flagship",
+    archetype: "craft",
+    title: "Haw River, North Carolina",
+    meta: "Gov · Town · Approved August 2026",
+    hook: "A full green-to-blue retheme carried through 632 variable bindings, with zero contrast failures afterward across 135 text and background pairs.",
+    blurb: practice.find((p) => p.slug === "haw-river")!.subtitle,
+    tags: ["Color System", "Variables", "Iteration"],
+    poster: "/images/cs/haw-river/home.jpg",
+    posterPosition: "top",
+    accent: "#00509D",
+  },
   {
     slug: "poolpilot",
     href: "/case-study/poolpilot",
@@ -37,9 +80,9 @@ export const work: WorkItem[] = [
     archetype: "build",
     title: "PoolPilot",
     meta: "Shipped · IoT · Full-stack",
-    hook: "A smart controller for a dumb pool pump — reverse-engineered protocol, hand-wired hardware, real-time app. It runs the family pool every day.",
+    hook: "A smart controller for a dumb pool pump — reverse-engineered protocol, hand-wired hardware, real-time app. It ran the family pool from June to mid-September 2026.",
     blurb:
-      "A self-hosted smart controller for a “dumb” pool pump — reverse-engineered RS-485 protocol, hand-wired ESP32 bridge hardware, and a real-time mobile app with scheduling and energy analytics. Designed, engineered, and shipped end-to-end; it runs the family pool every day.",
+      "A self-hosted smart controller for a “dumb” pool pump — reverse-engineered RS-485 protocol, hand-wired ESP32 bridge hardware, and a real-time mobile app with scheduling and energy analytics. Designed, engineered, and shipped end-to-end; it ran the family pool from June to mid-September 2026.",
     tags: ["Product Design", "Hardware", "Real-Time UI"],
     poster: "/images/home/poolpilot-concept.jpg",
     accent: "#3ecfd9",
@@ -79,7 +122,7 @@ export const work: WorkItem[] = [
     tier: "flagship",
     archetype: "craft",
     title: "City of Franklin, Indiana",
-    meta: "Shipped · Brand identity",
+    meta: "Brand identity · Website in design",
     hook: "A full civic rebrand — new logo, palette, type, and website. Most municipal projects design around a brand; Franklin let us redefine it.",
     blurb:
       "A full rebrand for a historic Indiana city — new logo, new palette, new type pairing, new website. Most municipal projects design around an existing brand. Franklin let us redefine it: custom wordmark, abstract arch, four color families, two type families, one design system that ties everything together.",
@@ -174,9 +217,9 @@ export const work: WorkItem[] = [
     archetype: "archive",
     title: "Revize Design System",
     meta: "Design systems",
-    hook: "The Figma component library behind 190+ government websites.",
+    hook: "The Figma design system behind 218 approved government website designs.",
     blurb:
-      "The Figma component library behind 190+ government websites — built for consistency, speed, and the team's ability to scale without rebuilding from scratch every time.",
+      "218 approved government website designs across 44 states, built on Revize's Figma design system: per-client themes on variables and tokens, and accessibility checked on every design.",
     tags: ["Variables", "Tokens", "Modes"],
     poster: "/images/cs/revize/system-overview.jpg",
   },
@@ -195,5 +238,17 @@ export const work: WorkItem[] = [
   },
 ];
 
-export const flagships = work.filter((w) => w.tier === "flagship");
+// Home order: government work first, then products and concepts.
+const flagshipOrder = [
+  "revize-at-scale",
+  "rankin-county",
+  "haw-river",
+  "franklin",
+  "poolpilot",
+  "dr-dabber",
+  "ai1",
+];
+export const flagships = flagshipOrder.map(
+  (slug) => work.find((w) => w.tier === "flagship" && w.slug === slug)!
+);
 export const archive = work.filter((w) => w.tier === "archive");

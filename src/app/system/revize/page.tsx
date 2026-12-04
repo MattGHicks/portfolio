@@ -25,9 +25,9 @@ export default function SystemRevize() {
               Back to work
             </Link>
 
-            <p className="cs-label">System 01</p>
-            <h1 className="cs-title">Revize Design<br />System</h1>
-            <p className="cs-subtitle">The Figma component library behind 190+ government websites — built for consistency, speed, and the team&apos;s ability to scale without rebuilding from scratch every time.</p>
+            <p className="cs-label">Revize · Dec 2022 – now</p>
+            <h1 className="cs-title">Revize at scale:<br />218 government sites</h1>
+            <p className="cs-subtitle">Nearly four years of fully remote work: 218 approved website designs for cities, counties, libraries and special districts across 44 states, five Horizon Interactive awards as designer of record, all built on Revize&apos;s Figma design system.</p>
 
             <div className="cs-tags">
               <span className="cs-tag">Variables</span>
@@ -45,9 +45,10 @@ export default function SystemRevize() {
           <div className="cs-content-container">
             <div className="cs-section animate-on-scroll">
               <p className="cs-section-label">Overview</p>
-              <h2 className="cs-section-title">A system that ships 190+ sites</h2>
-              <p className="cs-paragraph">The Revize Design System is the component library I built and maintained at Revize Software Systems. It powers every government website our team ships — from small townships to mid-sized cities. The goal was never just consistency; it was speed without sacrifice.</p>
-              <p className="cs-paragraph">Every component is built with Figma variables, design tokens, and mode switching baked in from the start. That means a designer can rebrand an entire template in minutes, swap between light and dark modes instantly, and hand off specs that developers can actually trust.</p>
+              <h2 className="cs-section-title">218 approved designs in 44 states</h2>
+              <p className="cs-paragraph">Since December 2022 I have taken government websites from client kickoff to approved design and developer handoff at Revize Software Systems: 218 approved designs across 44 states, from small villages and library districts to counties and mid-sized cities. Five of them won Horizon Interactive awards with me as designer of record (three Gold, one Best in Category, one Silver).</p>
+              <p className="cs-paragraph">Every one of them is built on Revize&apos;s Figma design system, which I contribute to and retheme for each client. The goal was never just consistency; it was speed without sacrifice.</p>
+              <p className="cs-paragraph">Every component is built with Figma variables, design tokens, and modes. For each client I retheme the brand slots, move the type to the concept, and bind every fill, gap and radius to a variable, so a color change carries through every board and developers get specs they can trust. On Haw River, North Carolina, a full green-to-blue retheme carried through 632 variable bindings.</p>
             </div>
 
             <div className="cs-section animate-on-scroll">
@@ -127,16 +128,16 @@ export default function SystemRevize() {
               <h2 className="cs-section-title">The numbers that matter</h2>
               <div className="cs-decisions">
                 <div className="cs-decision">
-                  <span className="cs-decision-name">Sites shipped</span>
-                  <span className="cs-decision-value">190+ government websites built on this system, from small townships to mid-sized cities.</span>
+                  <span className="cs-decision-name">Approved designs</span>
+                  <span className="cs-decision-value">218 government website designs approved across 44 states since December 2022.</span>
                 </div>
                 <div className="cs-decision">
-                  <span className="cs-decision-name">Design time</span>
-                  <span className="cs-decision-value">New project setup reduced from days to hours. Brand customization takes minutes instead of rebuilding from scratch.</span>
+                  <span className="cs-decision-name">Awards</span>
+                  <span className="cs-decision-value">Five Horizon Interactive awards as designer of record, 2024–2025: Gold for Golden, CO, Waukesha, WI and Gardner, KS; Best in Category for St. George, UT; Silver for Iosco-Arenac District Library, MI.</span>
                 </div>
                 <div className="cs-decision">
-                  <span className="cs-decision-name">Consistency</span>
-                  <span className="cs-decision-value">Every site ships with the same component quality, accessibility standards, and responsive behavior.</span>
+                  <span className="cs-decision-name">Accessibility</span>
+                  <span className="cs-decision-value">Every design is checked against WCAG 2.1 with a 399-item checklist before handoff. Rankin County, MS was approved on the first concept with zero contrast failures across 58 text and background pairs.</span>
                 </div>
                 <div className="cs-decision">
                   <span className="cs-decision-name">Handoff</span>
@@ -148,7 +149,7 @@ export default function SystemRevize() {
             <div className="cs-section animate-on-scroll">
               <p className="cs-section-label">Outcome</p>
               <h2 className="cs-section-title">A foundation that scales</h2>
-              <p className="cs-paragraph">The Revize Design System isn&apos;t just a component library — it&apos;s the infrastructure that lets a small design team ship enterprise-quality work at scale. When every component is built right once, you stop fixing the same problems on every project and start solving new ones.</p>
+              <p className="cs-paragraph">A shared design system is what lets a small design team ship this much work at this quality. When every component is built right once, you stop fixing the same problems on every project and start solving new ones.</p>
 
               <div className="cs-figma-wrapper">
                 <a href="https://www.figma.com/design/EAwoUKZDIZBUMX6C4F5quY/Design-System-V4?node-id=2002-5958&t=jeZoBB23Q8RsFIr7-1" target="_blank" rel="noopener" className="cs-figma-btn">

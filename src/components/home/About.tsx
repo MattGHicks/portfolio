@@ -1,4 +1,4 @@
-import { designerOfRecord, teamWins } from "@/data/awards";
+import { designerOfRecord } from "@/data/awards";
 import Reveal from "./Reveal";
 
 export default function About() {
@@ -16,14 +16,15 @@ export default function About() {
               I&apos;m Matt, a product designer in Tampa who also builds.
             </p>
             <p>
-              Three years and 190+ government websites at Revize taught me to
-              design at volume without losing rigor: one design system, a
-              399-item accessibility checklist, and nine Horizon Interactive
-              awards along the way.
+              Nearly four years and 218 approved government website designs
+              across 44 states at Revize taught me to design at volume without
+              losing rigor: one design system, a 399-item accessibility
+              checklist, and five Horizon Interactive awards as designer of
+              record along the way.
             </p>
             <p>
-              PoolPilot runs my family&apos;s pool on hardware I wired and a
-              protocol I reverse-engineered. This site is Next.js I wrote
+              PoolPilot ran my family&apos;s pool through the summer of 2026
+              on hardware I wired and a protocol I reverse-engineered. This site is Next.js I wrote
               myself. AI is the newest tool in the gap between design and
               shipping, and I architected my own workflow around Claude Code,
               MCP, and Figma AI. Systems I built, not shortcuts I take.
@@ -61,12 +62,6 @@ export default function About() {
                 </li>
               ))}
             </ol>
-            <p className="awards-foot label">
-              Plus {teamWins.length} team wins:{" "}
-              {teamWins
-                .map((a) => `${a.project}, ${a.state} (${a.level})`)
-                .join(" · ")}
-            </p>
           </Reveal>
         </div>
       </div>
